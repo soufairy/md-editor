@@ -2,7 +2,7 @@
 
 ブラウザで使える、シンプルなMarkdownエディタです。左で編集しながら、右でプレビューを確認できます。
 
-**使ってみる**：https://soufairy0822-rgb.github.io/md-editor/
+**使ってみる**：https://soufairy.github.io/md-editor/
 
 ## できること
 
